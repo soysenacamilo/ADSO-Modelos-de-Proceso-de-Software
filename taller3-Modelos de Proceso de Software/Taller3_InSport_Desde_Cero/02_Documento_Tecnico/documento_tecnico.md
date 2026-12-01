@@ -2,7 +2,7 @@
 
 **PROYECTO:** InSport - Plataforma de gestión de actividades deportivas e intercursos  
 **PROGRAMA:** Análisis y Desarrollo de Software (ADSO)  
-**EQUIPO EVALUADOR:** [Completar nombres de los integrantes]  
+**EQUIPO EVALUADOR:** [Escribir nombres completos de todos los integrantes]  
 **FECHA DE REVISIÓN:** 24 de noviembre de 2026  
 **VERSIÓN DEL DOCUMENTO:** 1.0.0  
 
@@ -86,7 +86,7 @@ La matriz detallada se encuentra en `../01_Matriz/03_matriz_riesgos.md`. Se usa 
 | Alcance excesivo y retraso | 4 | 4 | 16 Crítico | MVP, priorización y control del backlog. |
 | Acceso indebido a funciones administrativas | 3 | 5 | 15 Alto | Autorización en servidor y pruebas negativas. |
 | Modificación no autorizada de resultados | 3 | 5 | 15 Alto | Roles, auditoría e historial de cambios. |
-| Exposición de datos personales | 3 | 5 | 15 Alto | Minimización, controles de acceso y protección de comunicaciones. |
+| Exposición de datos personales o tratamiento sin autorización institucional | 3 | 5 | 15 Alto | Minimización, autorización institucional, controles de acceso y revisión de obligaciones aplicables de protección de datos. |
 | Conflictos de programación | 3 | 4 | 12 Alto | Reglas explícitas y validación de horarios. |
 
 ## 2.2. Mapeo de riesgos derivados del incumplimiento de RNF
@@ -107,14 +107,15 @@ La matriz detallada se encuentra en `../01_Matriz/03_matriz_riesgos.md`. Se usa 
 3. **Integridad de datos:** aplicar validaciones en interfaz y backend, restricciones de base de datos y transacciones cuando corresponda.
 4. **Control de cambios:** usar Git, ramas o una estrategia de commits acordada, revisiones por pares y etiquetas de versiones estables.
 5. **Pruebas:** automatizar pruebas unitarias y de integración para las reglas críticas; realizar pruebas de aceptación con usuarios.
-6. **Respaldo:** establecer periodicidad, responsable, ubicación segura y prueba de restauración según la infraestructura real.
-7. **Contingencia:** ante un error de despliegue, detener la publicación, regresar a la versión estable y registrar la causa.
+6. **Privacidad y cumplimiento:** confirmar con la institución qué datos pueden recopilarse, quién puede consultarlos, cuánto tiempo se conservan y qué autorizaciones/avisos se requieren antes de usar datos reales de estudiantes. Revisar el marco colombiano de protección de datos personales antes de una puesta en operación.
+7. **Respaldo:** establecer periodicidad, responsable, ubicación segura y prueba de restauración según la infraestructura real.
+8. **Contingencia:** ante un error de despliegue, detener la publicación, regresar a la versión estable y registrar la causa.
 
 # 3. ESTUDIO COMPARATIVO Y VALIDACIÓN DE MODELOS DE PROCESO
 
 ## 3.1. Matriz maestra de validación comparativa
 
-La matriz completa se presenta en `../01_Matriz/01_matriz_maestra.md`. Se evaluaron modelos prescriptivos, evolutivos, especializados, ágiles y de entrega continua. La conclusión principal es:
+La matriz completa se presenta en `../01_Matriz/01_matriz_maestra.md`. Se evaluaron modelos prescriptivos, evolutivos, especializados, ágiles y de entrega continua. La clasificación y comparación se apoya en los modelos de proceso y los enfoques ágiles descritos por Pressman y Maxim [1]. La conclusión principal es:
 
 - **Apto:** modelo incremental; Scrum como marco de organización; prototipos desechables para descubrir requisitos; prácticas de XP y FDD como apoyo.
 - **Parcialmente apto:** Cascada, V, prototipos evolutivos, Espiral, concurrente, UP/RUP, ASD, DSDM, Crystal, DevOps, CBD y DSOA.
@@ -124,16 +125,16 @@ Los veredictos no significan que un modelo sea universalmente bueno o malo; expr
 
 ## 3.2. Matriz de evaluación ponderada
 
-La matriz numérica se encuentra en `../01_Matriz/02_evaluacion_ponderada.md`. Los pesos priorizan adaptación a cambios (20%), entrega temprana (20%), calidad (15%), riesgos (15%), participación (10%), viabilidad de recursos (10%) y trazabilidad (10%).
+La matriz numérica se encuentra en `../01_Matriz/02_evaluacion_ponderada.md`. La selección es una valoración académica del equipo y no una medición experimental. Los pesos priorizan adaptación a cambios (20%), entrega temprana (20%), calidad (15%), riesgos (15%), participación (10%), viabilidad de recursos (10%) y trazabilidad (10%).
 
 | Alternativa | Resultado |
 |---|---:|
-| Scrum | 86/100 |
+| Scrum | 85/100 |
 | Incremental | 84/100 |
 | DevOps | 83/100 |
 | XP (prácticas) | 79/100 |
 | Espiral / WINWIN | 76/100 |
-| Prototipos desechables | 75/100 |
+| Prototipos desechables | 74/100 |
 
 La puntuación de Scrum no significa que sustituya al modelo incremental. Scrum organiza el trabajo y el incremental describe la estrategia de entrega del producto.
 
@@ -153,8 +154,8 @@ La puntuación de Scrum no significa que sustituya al modelo incremental. Scrum 
 
 Se selecciona una **arquitectura de proceso híbrida: desarrollo incremental + Scrum + prácticas técnicas de XP + controles DevOps básicos**.
 
-- El enfoque incremental permite entregar el sistema por módulos funcionales.
-- Scrum proporciona planificación, revisión y retrospectiva por Sprint.
+- El enfoque incremental permite entregar el sistema por módulos funcionales [1].
+- Scrum proporciona planificación, revisión y retrospectiva por Sprint, de acuerdo con los eventos y responsabilidades definidos en la Guía Scrum [2].
 - XP aporta pruebas, integración frecuente, refactorización y diseño simple.
 - DevOps aporta control de versiones, automatización de pruebas y preparación de despliegues reproducibles.
 - El prototipado desechable se usa al comienzo para validar pantallas y flujos con estudiantes y docentes.
@@ -163,7 +164,7 @@ La selección se ajusta al equipo formativo: permite demostrar avances, aprender
 
 ## 4.2. Diagrama de flujo del ciclo de vida adoptado
 
-El diagrama Mermaid está en `../03_Diagramas/01_ciclo_de_vida.md`. El ciclo propuesto es:
+El diagrama Mermaid está en `../03_Diagramas/01_ciclo_de_vida.md`. La arquitectura lógica propuesta del sistema se documenta en `../03_Diagramas/04_arquitectura_logica.md`; es independiente de una tecnología específica y debe ajustarse cuando se seleccione el stack. El ciclo propuesto es:
 
 1. Diagnóstico y levantamiento de requisitos.
 2. Priorización del Product Backlog y definición del MVP.
@@ -228,7 +229,7 @@ Las actividades estructurales de comunicación, planeación, modelado, construcc
 | Fase | Artefactos/documentos | Producto técnico | Responsable |
 |---|---|---|---|
 | Diagnóstico | Acta de alcance, mapa de interesados, RF/RNF, riesgos iniciales | Backlog inicial y prototipo desechable | PO + analista |
-| Arquitectura | Casos de uso, modelo de datos, diagrama de componentes, decisiones técnicas | Estructura inicial del proyecto | Equipo técnico |
+| Arquitectura | Casos de uso, modelo de datos, diagrama lógico de arquitectura, decisiones técnicas | Estructura inicial del proyecto | Equipo técnico |
 | Planificación | Objetivo del Sprint, tareas, criterios de aceptación | Sprint Backlog | Developers |
 | Construcción | Historias, diseño de interfaz, registro de cambios | Código fuente del incremento | Developers |
 | Verificación | Casos de prueba, resultados, defectos | Suite de pruebas y versión corregida | Calidad + Developers |
@@ -263,7 +264,7 @@ Las actividades estructurales de comunicación, planeación, modelado, construcc
 
 ## 5.3. Estrategia DevOps y pipeline CI/CD
 
-La estrategia se implementará de manera gradual y según las herramientas e infraestructura disponibles. No se presupone que InSport ya tenga un servidor productivo.
+La estrategia se implementará de manera gradual y según las herramientas e infraestructura disponibles. Se toman como referencia prácticas de DevOps y desarrollo seguro descritas en [4] y [5]. No se presupone que InSport ya tenga un servidor productivo.
 
 **Flujo propuesto:**
 1. El desarrollador realiza cambios en una rama o flujo de trabajo acordado.
@@ -301,28 +302,25 @@ La estrategia se implementará de manera gradual y según las herramientas e inf
 
 ## 6.1. Declaración de transparencia y uso ético de IA generativa / herramientas de apoyo
 
-Para la elaboración de este documento se pueden utilizar herramientas digitales y de inteligencia artificial generativa como apoyo para organizar ideas, revisar redacción, proponer estructuras y explicar conceptos. Su uso no reemplaza la lectura de las fuentes, el análisis del equipo ni la validación de requisitos con los usuarios.
+En la revisión y edición de este material se utilizó ChatGPT (OpenAI) como herramienta de apoyo para detectar inconsistencias, corregir cálculos, mejorar la organización y proponer un diagrama lógico de arquitectura. Esta asistencia no sustituye la consulta de las fuentes académicas, el análisis del equipo ni la validación de requisitos con los usuarios.
 
-El equipo debe revisar, corregir y comprender todo contenido asistido por IA antes de entregarlo. No se deben inventar entrevistas, pruebas ejecutadas, resultados medidos, aprobaciones institucionales ni referencias. Los datos de estudiantes deben manejarse con autorización y minimización. El equipo conserva la responsabilidad sobre la exactitud, originalidad, privacidad y cumplimiento de las normas académicas.
+Antes de entregar, los integrantes deben leer y verificar cada apartado, confirmar que comprenden las decisiones técnicas y ajustar cualquier contenido que no corresponda al trabajo realmente realizado. No se deben presentar como ejecutadas entrevistas, pruebas, mediciones, aprobaciones institucionales o despliegues que no hayan ocurrido. Tampoco deben incluirse datos reales de estudiantes sin autorización y medidas de protección adecuadas.
 
-**Declaración para completar por el equipo:**  
-“Declaramos que las herramientas de apoyo utilizadas fueron: [indicar herramientas]. Se utilizaron para: [describir tareas]. El equipo verificó y ajustó el contenido, y asume la responsabilidad del documento y de los resultados presentados.”
+**Responsabilidad del equipo:** completar los nombres de los integrantes, confirmar que esta declaración describe fielmente el uso de herramientas y asumir la responsabilidad por la versión final entregada.
 
 ## 6.2. Referencias bibliográficas
 
-[1] R. S. Pressman y B. R. Maxim, *Software Engineering: A Practitioner's Approach*, 8.ª ed. New York: McGraw-Hill Education, 2015. Consultar especialmente el capítulo 4, “Process Models”, y el capítulo 5, “Agile Development”, en esta edición. **Nota:** la guía del taller menciona capítulos 2 y 3; la numeración cambia entre ediciones. En la 9.ª edición, McGraw-Hill ubica “Process Models” en el capítulo 2 y “Agility and Process” en el capítulo 3. El equipo debe citar la edición que realmente consulte.
+[1] R. S. Pressman y B. R. Maxim, *Software Engineering: A Practitioner's Approach*, 9.ª ed. New York: McGraw-Hill Education, 2020. Consultar especialmente el capítulo 2, “Process Models”, y el capítulo 3, “Agility and Process”. La editorial identifica estos capítulos con esa numeración en la novena edición.
 
-[2] R. S. Pressman y B. R. Maxim, *Software Engineering: A Practitioner's Approach*, 9.ª ed. McGraw-Hill, 2024. Capítulos 2, “Process Models”, y 3, “Agility and Process”.
+[2] K. Schwaber y J. Sutherland, *The Scrum Guide: The Definitive Guide to Scrum: The Rules of the Game*, noviembre de 2020. Disponible en: https://scrumguides.org/
 
-[3] K. Schwaber y J. Sutherland, *The Scrum Guide: The Definitive Guide to Scrum: The Rules of the Game*, noviembre de 2020. Disponible en: https://scrumguides.org/
+[3] K. Beck et al., “Manifesto for Agile Software Development”, 2001. Disponible en: https://agilemanifesto.org/
 
-[4] Manifesto for Agile Software Development, “Manifesto for Agile Software Development”, 2001. Disponible en: https://agilemanifesto.org/
+[4] Google Cloud, “DevOps capabilities”, documentación técnica. Disponible en: https://docs.cloud.google.com/architecture/devops
 
-[5] Google Cloud, “DevOps capabilities”, documentación técnica. Disponible en: https://docs.cloud.google.com/architecture/devops
+[5] National Institute of Standards and Technology, *Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities*, NIST SP 800-218, febrero de 2022. Disponible en: https://csrc.nist.gov/pubs/sp/800/218/final
 
-[6] National Institute of Standards and Technology, *Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities*, NIST SP 800-218, febrero de 2022. Disponible en: https://csrc.nist.gov/pubs/sp/800/218/final
-
-[7] R. S. Pressman, *Ingeniería del software: un enfoque práctico*, 7.ª ed. McGraw-Hill, 2010. Usar esta referencia solo si esa es la edición consultada por el equipo.
+**Nota de uso de fuentes:** las referencias deben conservarse únicamente si el equipo consultó esas fuentes. Si se utilizó otra edición o traducción de Pressman, debe reemplazarse la referencia [1] por los datos bibliográficos de la edición efectivamente consultada, comprobando que los capítulos 2 y 3 correspondan a los temas indicados.
 
 ---
 
