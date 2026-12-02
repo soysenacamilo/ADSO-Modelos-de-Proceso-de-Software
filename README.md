@@ -4,6 +4,4 @@ Repositorio de actividades del programa Análisis y Desarrollo de Software (ADSO
 
 ## Taller 3 — Investigación y práctica: modelos de proceso de software
 
-Taller 3 y el caso de estudio InSport se encuentran en:
-
-[`taller3-Modelos de Proceso de Software/Taller3_InSport_Desde_Cero/`](taller3-Modelos%20de%20Proceso%20de%20Software/Taller3_InSport_Desde_Cero/)
+Taller 3 y el proyecto se encuentra en :
