@@ -4,4 +4,4 @@
 ## Proyecto: Pan-Click
 ## Versión del paquete: 1.0.0
 ## Fecha de elaboración: 1 de diciembre de 2026
-## Equipo: Jair Nicolas Alarcón Mora, Juan Camilo Jimenez Albor y Paula Andrea Mutis Pineda
+Equipo: Jair Nicolas Alarcón Mora, Juan Camilo Jimenez Albor y Paula Andrea Mutis Pineda
