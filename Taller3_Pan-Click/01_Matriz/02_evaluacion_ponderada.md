@@ -32,6 +32,3 @@ Incremental = (15×4 + 20×5 + 20×5 + 15×4 + 15×5 + 15×4) / 5 = 91 puntos.
 
 ## Interpretación
 Incremental obtiene la mayor puntuación por permitir construir y validar módulos separados y ajustarse al cronograma académico. Scrum queda muy cerca y se recomienda como marco de gestión del equipo. La puntuación de Scrum no significa que Scrum sea un ciclo de vida alternativo al incremental: cumplen funciones complementarias.
-
-## Nota de validez
-Las calificaciones son juicio técnico-académico propuesto a partir de la información disponible en los archivos Pan-Click. No son datos de encuesta ni resultados de una evaluación oficial. El equipo y el instructor deben ratificar los pesos y notas.
