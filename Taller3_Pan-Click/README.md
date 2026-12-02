@@ -38,11 +38,3 @@ Se propone un **ciclo de vida incremental**, gestionado con **Scrum** y apoyado 
 - Cascada: **60/100**
 - Espiral: **64/100**
 
-Las puntuaciones son una valoración académica del equipo, no mediciones empíricas ni resultados exigidos por el cliente.
-
-## Estado y límites
-- El SRS identifica 17 requisitos funcionales (RF1–RF17) y 14 no funcionales (RNF1–RNF14).
-- El PL01 contiene planeación e instrumentos propuestos. No presenta resultados tabulados de encuestas ni evidencia de que todas las técnicas ya se hayan aplicado.
-- El primer trimestre se delimita a levantamiento de información, requisitos, diagramas, prototipo no funcional y patrón de diseño. No se afirma que Pan-Click esté implementado, probado integralmente o desplegado.
-- Los datos pendientes y las decisiones no confirmadas se identifican expresamente en el documento.
-
