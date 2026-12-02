@@ -1,5 +1,5 @@
 # Taller 3 – Modelos de Proceso de Software
-### Caso de estudio: Pan-Click – Panadería y Pastelería La Fontana
+ Caso de estudio: Pan-Click – Panadería y Pastelería La Fontana
 ## Programa: SENA – formación en desarrollo de software
 ## Proyecto: Pan-Click
 ## Versión del paquete: 1.0.0
