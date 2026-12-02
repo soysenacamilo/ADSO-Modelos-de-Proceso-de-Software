@@ -17,15 +17,3 @@
 | Tortas personalizadas | RF14–RF15 | Encargo con atributos e imagen de referencia. |
 | Contacto e idiomas | RF7, RF16 | Comunicación y disponibilidad multilingüe. |
 | Calidad transversal | RNF1–RNF14 | Rendimiento, seguridad, privacidad, fiabilidad, usabilidad y mantenibilidad. |
-
-## Información que no debe darse por confirmada
-- No se encontraron resultados tabulados de encuestas en el archivo PL01.
-- Las entrevistas y observaciones aparecen como técnicas planeadas/propuestas; no se presentan actas o resultados verificables.
-- El número de encuestados está pendiente.
-- El proveedor de pago, servicio de correo, stack de backend y hosting están por definir.
-- El material de catálogo, precios, logo y colores debe ser confirmado/entregado por la panadería.
-- Los prototipos se mencionan como pendientes en el SRS.
-- No hay evidencia en los archivos de que el sistema esté programado, probado en producción o desplegado.
-
-## Nota de privacidad
-Los archivos fuente contienen datos de contacto personales de aprendices y personas del negocio. Este paquete evita reproducir correos y teléfonos en el documento técnico. Para una publicación abierta del repositorio, revisar y retirar datos personales no necesarios.
