@@ -46,9 +46,3 @@ Las puntuaciones son una valoración académica del equipo, no mediciones empír
 - El primer trimestre se delimita a levantamiento de información, requisitos, diagramas, prototipo no funcional y patrón de diseño. No se afirma que Pan-Click esté implementado, probado integralmente o desplegado.
 - Los datos pendientes y las decisiones no confirmadas se identifican expresamente en el documento.
 
-## Antes de entregar
-- Confirmar ortografía y forma oficial de los nombres.
-- Completar firmas, fechas de aprobación y responsables de cada requisito.
-- Confirmar con el instructor los criterios y ponderaciones de la evaluación comparativa.
-- Aplicar las técnicas pendientes y reemplazar los estados propuestos por resultados reales.
-- Confirmar catálogo, precios, logo, colores, proveedor de correo y proveedor de pagos.
