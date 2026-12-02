@@ -244,33 +244,8 @@ La matriz detallada se encuentra en `../01_Matriz/03_matriz_riesgos.md`. Los rie
 
 Se recomienda revisar probabilidad e impacto durante cada Sprint, asignar responsables y registrar decisiones y acciones de mitigación.
 
-# 10. ENTREGABLES Y CRITERIOS DE ACEPTACIÓN
 
-| Entregable | Criterio de aceptación propuesto |
-|---|---|
-| Documento de requisitos | RF/RNF revisados, trazables y aprobados por cliente/instructor. |
-| Diagramas de procesos y casos de uso | Representan los procesos y actores acordados. |
-| Prototipo no funcional | Pantallas principales navegables o representadas; rotulado como prototipo. |
-| Diseño de base de datos | Entidades y relaciones coherentes con módulos y reglas aprobadas. |
-| Incrementos funcionales | Funciones priorizadas implementadas y demostrables, con pruebas asociadas. |
-| Plan y evidencias de pruebas | Casos, resultados, defectos y correcciones registrados. |
-| Manuales | Instrucciones para cliente/administrador y documentación técnica básica. |
-| Preparación de instalación | Entorno configurado, respaldo y autorización de publicación cuando corresponda. |
-
-# 11. INFORMACIÓN PENDIENTE Y DECISIONES POR CONFIRMAR
-
-1. Confirmar roles individuales de los tres aprendices y completar responsables de requisitos.
-2. Definir duración de Sprints y disponibilidad de la propietaria para revisiones.
-3. Completar aplicación de entrevistas, observación y encuesta; definir tamaño de muestra.
-4. Tabular los resultados reales en PL01 y redactar el análisis a partir de esos datos.
-5. Recibir catálogo, precios, imágenes, logo, colores, datos de contacto y horarios.
-6. Definir proveedor de correo y proveedor de pagos.
-7. Seleccionar backend, motor de base de datos, hosting y herramientas.
-8. Elaborar y validar mockups/prototipos.
-9. Confirmar criterios de prueba para los objetivos de 100 usuarios concurrentes y carga menor a cinco segundos.
-10. Validar obligaciones aplicables de comercio electrónico, protección de datos y consumidor antes de operar.
-
-# 12. CONCLUSIONES
+# 10. CONCLUSIONES
 
 Pan-Click cuenta con una definición inicial de alcance y requisitos que permite organizar el desarrollo por módulos. El enfoque incremental, gestionado con Scrum, se ajusta a la posibilidad de validar progresivamente el catálogo, los pedidos, las tortas personalizadas y los reportes con la propietaria del negocio.
 
@@ -278,7 +253,7 @@ Las prácticas de XP, prototipado y DevOps/DevSecOps complementan la propuesta a
 
 La documentación disponible todavía deja decisiones abiertas: tecnologías, proveedores externos, prototipos, responsables, fechas y resultados de recolección de información. Por eso, este documento distingue entre requisitos definidos, propuestas y actividades pendientes, sin presentar el sistema como terminado.
 
-# 13. REFERENCIAS Y FUENTES
+# 11. REFERENCIAS Y FUENTES
 
 - IEEE. (1998). *IEEE Std 830-1998: Recommended Practice for Software Requirements Specifications*. Referencia consignada en el SRS del proyecto.
 - Congreso de la República de Colombia. (2012). *Ley 1581 de 2012: Disposiciones generales para la protección de datos personales*. Referencia consignada en el SRS; verificar reglamentación y obligaciones vigentes antes de la puesta en operación.
