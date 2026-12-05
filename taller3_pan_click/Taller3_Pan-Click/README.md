@@ -6,10 +6,8 @@
 **Versión del paquete:** 2.0  
 **Fecha de elaboración:** 1 de diciembre de 2026 (última edición: 5 de diciembre de 2026)  
 **Equipo:** Jair Nicolas Alarcón Mora, Juan Camilo Jimenez Albor y Paula Andrea Mutis Pineda  
-**Instructor:** Edwin Albeiro Ramos Villamil  
 **Cliente / usuario clave:** Judith Milena Mera Felacio
 
-> Este paquete toma como base el SRS IEEE 830, la presentación del proyecto Pan-Click y el archivo PL01 de recolección de información. Los análisis comparativos, ponderaciones, riesgos y diagramas son propuestas académicas elaboradas para este caso; deben ser revisados por el equipo y el instructor.
 
 ## Descripción del proyecto
 Pan-Click es un sistema de información web para apoyar la gestión de productos, pedidos, tortas personalizadas y reportes de ventas de la Panadería y Pastelería La Fontana, ubicada en Centro Mayor, Bogotá D.C.
